@@ -251,7 +251,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
-## 🎯 <a name="marketing"></a>Marketing
+## 🎯 - [PlugForms MCP](https://github.com/plugforms/plugforms-mcp) - MCP server for PlugForms, a free drop-in lead-form backend for static and AI-built websites (create sites, get form snippets, generate llms.txt / ai-info files, and list leads).<a name="marketing"></a>Marketing
 
 > Tools that help marketers write better content and run better campaigns.
 
